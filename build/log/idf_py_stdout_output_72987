@@ -1,57 +1,0 @@
-Command: ninja flash
-[1/5] cd /home/account/CLionProjects/TMC_Motion_Controller/build && /home/account/.espressif/tools/python/v6.1/venv/bin/python /home/account/.espressif/v6.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/account/CLionProjects/TMC_Motion_Controller/build/partition_table/partition-table.bin /home/account/CLionProjects/TMC_Motion_Controller/build/TMC_Motion_Controller.bin
-TMC_Motion_Controller.bin binary size 0x38ae0 bytes. Smallest app partition is 0x100000 bytes. 0xc7520 bytes (78%) free.
-[2/5] Performing build step for 'bootloader'
-[1/1] cd /home/account/CLionProjects/TMC_Motion_Controller/build/bootloader && /home/account/.espressif/tools/python/v6.1/venv/bin/python /home/account/.espressif/v6.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/account/CLionProjects/TMC_Motion_Controller/build/bootloader/bootloader.bin
-Bootloader binary size 0x53c0 bytes. 0x2c40 bytes (35%) free.
-[3/5] No install step for 'bootloader'
-[4/5] Completed 'bootloader'
-[4/5] Running utility command for flash
-esptool --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default-reset --after=hard-reset write-flash --flash-mode dio --flash-freq 80m --flash-size 2MB 0x0 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 TMC_Motion_Controller.bin --diff-with bootloader/bootloader_flashed.bin partition_table/partition-table_flashed.bin TMC_Motion_Controller_flashed.bin
-esptool v5.6.0
-Serial port /dev/ttyACM0:
-Connecting...
-[1A[2K[1A[2KConnected to ESP32-S3 on /dev/ttyACM0:
-Chip type:          ESP32-S3 (QFN56) (revision v0.2)
-Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
-Crystal frequency:  40MHz
-USB mode:           USB-Serial/JTAG
-MAC:                e8:f6:0a:d3:5c:bc
-
-Uploading stub flasher...
-Running stub flasher...
-[1A[2K[1A[2KStub flasher running.
-Changing baud rate to 460800...
-Changed.
-
-Configuring flash size...
-
-Writing 'bootloader/bootloader.bin' at 0x00000000...
-SHA digest in image updated.
-SHA digest in image updated.
-No changed sectors found, verifying if data is in flash...
-[1A[2K'bootloader/bootloader.bin' at 0x00000000 verified.
-
-Writing 'partition_table/partition-table.bin' at 0x00008000...
-No changed sectors found, verifying if data is in flash...
-[1A[2K'partition_table/partition-table.bin' at 0x00008000 verified.
-
-Writing 'TMC_Motion_Controller.bin' at 0x00010000...
-Changed data sectors found, fast reflashing...
-Reflashing 1 changed sector at 0x00010000...
-Flash will be erased from 0x00010000 to 0x00010fff...
-Compressed 4096 bytes to 1906...
-[2KWriting at 0x00011000 [38;5;70m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 1.86kB/1.86kB [0s] 
-[1A[2K[1A[2KWrote 4096 bytes (1906 compressed) at 0x00010000 in 0.0 seconds (5759.7 kbit/s).
-Reflashing 52 changed sectors at 0x00015000...
-Flash will be erased from 0x00015000 to 0x00048fff...
-Compressed 212992 bytes to 121907...
-[2KWriting at 0x00020996 [38;5;197m━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━[0m  13.4% 16.00kB/119.05kB [0s] [2KWriting at 0x000263d8 [38;5;197m━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━━━━━[0m  26.9% 32.00kB/119.05kB [0s] [2KWriting at 0x0002caf1 [38;5;197m━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━━━━━[0m  40.3% 48.00kB/119.05kB [0s] [2KWriting at 0x00033412 [38;5;197m━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━[0m  53.8% 64.00kB/119.05kB [0s] [2KWriting at 0x00039647 [38;5;197m━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━[0m  67.2% 80.00kB/119.05kB [0s] [2KWriting at 0x0003f702 [38;5;197m━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━[0m  80.6% 96.00kB/119.05kB [0s] [2KWriting at 0x00045b17 [38;5;197m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━[0m  94.1% 112.00kB/119.05kB [1s] [2KWriting at 0x00049000 [38;5;70m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m 100.0% 119.05kB/119.05kB [1s] 
-[1A[2K[1A[2KWrote 212992 bytes (121907 compressed) at 0x00015000 in 1.3 seconds (1279.0 kbit/s).
-Verifying written data...
-[1A[2KHash of data verified.
-
-Hard resetting via RTS pin...
-[31mFAILED: [0mCMakeFiles/flash.util 
-cd /home/account/CLionProjects/TMC_Motion_Controller && /snap/clion/525/bin/cmake/linux/x64/bin/cmake -D IDF_PATH=/home/account/.espressif/v6.1/esp-idf -D "SERIAL_TOOL=/home/account/.espressif/tools/python/v6.1/venv/bin/python;-m;esptool;--chip;esp32s3" -D "SERIAL_TOOL_ARGS=--before=default-reset;--after=hard-reset;write-flash;@flash_args" -D SERIAL_TOOL_IS_WRITE_FLASH=1 -D SERIAL_TOOL_FLASH_ARGS_FILE=flash_args -D WORKING_DIRECTORY=/home/account/CLionProjects/TMC_Motion_Controller/build -P /home/account/.espressif/v6.1/esp-idf/components/esptool_py/run_serial_tool.cmake
-ninja: build stopped: subcommand failed.

@@ -1,5 +1,0 @@
-"-specs=/home/account/CLionProjects/TMC_Motion_Controller/build/bootloader/specs/picolibc.specs"
--mlongcalls
--fno-builtin-memcpy
--fno-builtin-memset
--fno-builtin-bzero
