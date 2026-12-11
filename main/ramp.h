@@ -2,7 +2,7 @@
 #include "esp_err.h"
 #include "stepper_motion.h"
 
-#define RAMP_HZ  100
+#define RAMP_HZ  1000
 
 typedef struct {
     stepper_t *left;

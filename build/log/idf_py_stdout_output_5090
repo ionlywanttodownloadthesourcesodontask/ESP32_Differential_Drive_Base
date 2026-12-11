@@ -1,0 +1,19 @@
+Command: ninja all
+[1/9] Performing build step for 'bootloader'
+[1/1] cd /home/account/CLionProjects/TMC_Motion_Controller/build/bootloader && /home/account/.espressif/tools/python/v6.1/venv/bin/python /home/account/.espressif/v6.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/account/CLionProjects/TMC_Motion_Controller/build/bootloader/bootloader.bin
+Bootloader binary size 0x53c0 bytes. 0x2c40 bytes (35%) free.
+[2/9] No install step for 'bootloader'
+[3/9] Completed 'bootloader'
+[4/9] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/TMC_Motion_Controller.c.obj
+[5/9] Linking C static library esp-idf/main/libmain.a
+[6/9] Generating esp-idf/esp_system/ld/sections.ld
+Skipping linker script generation, section names unchanged
+[7/9] Linking CXX executable TMC_Motion_Controller.elf
+[8/9] Generating binary image from built executable
+esptool v5.6.0
+Creating ESP32-S3 image...
+Merged 3 ELF sections.
+Successfully created ESP32-S3 image.
+Generated /home/account/CLionProjects/TMC_Motion_Controller/build/TMC_Motion_Controller.bin
+[9/9] cd /home/account/CLionProjects/TMC_Motion_Controller/build && /home/account/.espressif/tools/python/v6.1/venv/bin/python /home/account/.espressif/v6.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/account/CLionProjects/TMC_Motion_Controller/build/partition_table/partition-table.bin /home/account/CLionProjects/TMC_Motion_Controller/build/TMC_Motion_Controller.bin
+TMC_Motion_Controller.bin binary size 0x38ae0 bytes. Smallest app partition is 0x100000 bytes. 0xc7520 bytes (78%) free.

@@ -6,7 +6,7 @@
 #include "driver/pulse_cnt.h"
 
 #define STEPPER_MCPWM_GROUP  0          // 3 timers per group, enough for 2 wheels
-#define STEPPER_TIMER_HZ     1000000    // 1 MHz tick
+#define STEPPER_TIMER_HZ     10000000    // 10 MHz tick
 #define STEPPER_MAX_PERIOD   65000      // 16-bit timer -> ~15.4 Hz minimum
 #define STEPPER_MIN_RATE     ((float)STEPPER_TIMER_HZ / STEPPER_MAX_PERIOD)
 #define STEPPER_MAX_RATE     50000.0f   // steps/s clamp

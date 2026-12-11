@@ -1,0 +1,2 @@
+source /home/account/CLionProjects/TMC_Motion_Controller/build/gdbinit/symbols
+source /home/account/CLionProjects/TMC_Motion_Controller/build/gdbinit/connect

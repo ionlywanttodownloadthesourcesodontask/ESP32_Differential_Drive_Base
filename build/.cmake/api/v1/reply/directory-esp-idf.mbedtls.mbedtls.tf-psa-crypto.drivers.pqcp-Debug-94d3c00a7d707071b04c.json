@@ -1,0 +1,63 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install",
+			"include"
+		],
+		"files" : 
+		[
+			"/home/account/.espressif/v6.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/driver.cmake",
+			"/home/account/.espressif/v6.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 7,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 51,
+				"parent" : 2
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "include",
+			"paths" : 
+			[
+				{
+					"from" : "/home/account/.espressif/v6.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp/include",
+					"to" : "."
+				}
+			],
+			"type" : "directory"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "esp-idf/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp",
+		"source" : "/home/account/.espressif/v6.1/esp-idf/components/mbedtls/mbedtls/tf-psa-crypto/drivers/pqcp"
+	}
+}

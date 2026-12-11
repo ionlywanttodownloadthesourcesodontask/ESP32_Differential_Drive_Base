@@ -1,0 +1,73 @@
+Command: ninja flash
+Traceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/__main__.py"[0m, line [35m9[0m, in [35m<module>[0m
+    [31mesptool._main[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/__init__.py"[0m, line [35m1371[0m, in [35m_main[0m
+    [31mmain[0m[1;31m()[0m
+    [31m~~~~[0m[1;31m^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/__init__.py"[0m, line [35m1321[0m, in [35mmain[0m
+    [31mcli[0m[1;31m(args=args, esp=esp)[0m
+    [31m~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/cli_util.py"[0m, line [35m274[0m, in [35m__call__[0m
+    return [31msuper().__call__[0m[1;31m(*args, **kwargs)[0m
+           [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/rich_click/rich_command.py"[0m, line [35m401[0m, in [35m__call__[0m
+    return [31msuper().__call__[0m[1;31m(*args, **kwargs)[0m
+           [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/click/core.py"[0m, line [35m1569[0m, in [35m__call__[0m
+    return [31mself.main[0m[1;31m(*args, **kwargs)[0m
+           [31m~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/rich_click/rich_command.py"[0m, line [35m215[0m, in [35mmain[0m
+    rv = self.invoke(ctx)
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/click/core.py"[0m, line [35m1969[0m, in [35minvoke[0m
+    with [1;31msub_ctx[0m:
+         [1;31m^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/click/core.py"[0m, line [35m559[0m, in [35m__exit__[0m
+    exit_result = self._close_with_exception_info(exc_type, exc_value, tb)
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/click/core.py"[0m, line [35m704[0m, in [35m_close_with_exception_info[0m
+    exit_result = self._exit_stack.__exit__(exc_type, exc_value, tb)
+  File [35m"/usr/lib/python3.14/contextlib.py"[0m, line [35m619[0m, in [35m__exit__[0m
+    raise exc
+  File [35m"/usr/lib/python3.14/contextlib.py"[0m, line [35m604[0m, in [35m__exit__[0m
+    if [31mcb[0m[1;31m(*exc_details)[0m:
+       [31m~~[0m[1;31m^^^^^^^^^^^^^^[0m
+  File [35m"/usr/lib/python3.14/contextlib.py"[0m, line [35m482[0m, in [35m_exit_wrapper[0m
+    [31mcallback[0m[1;31m(*args, **kwds)[0m
+    [31m~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/__init__.py"[0m, line [35m680[0m, in [35mteardown[0m
+    [31mreset_chip[0m[1;31m(esp, ctx.obj["after"])[0m
+    [31m~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/cmds.py"[0m, line [35m2832[0m, in [35mreset_chip[0m
+    [31mesp.hard_reset[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/targets/esp32s3.py"[0m, line [35m371[0m, in [35mhard_reset[0m
+    [31mESPLoader.hard_reset[0m[1;31m(self, uses_usb_otg)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/loader.py"[0m, line [35m2189[0m, in [35mhard_reset[0m
+    [31mHardReset([0m
+    [31m~~~~~~~~~~[0m
+    ...<2 lines>...
+        [31mflow_control=uses_hardware_flow_control(self.get_usb_vid_pid()),[0m
+        [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+    [31m)[0m[1;31m()[0m
+    [31m~[0m[1;31m^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/esptool/reset.py"[0m, line [35m63[0m, in [35m__call__[0m
+    [31mself.port.open[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/serial/serialposix.py"[0m, line [35m336[0m, in [35mopen[0m
+    [31mself._update_dtr_state[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/home/account/.espressif/tools/python/v6.1/venv/lib/python3.14/site-packages/serial/serialposix.py"[0m, line [35m715[0m, in [35m_update_dtr_state[0m
+    [31mfcntl.ioctl[0m[1;31m(self.fd, TIOCMBIC, TIOCM_DTR_str)[0m
+    [31m~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mOSError[0m: [35m[Errno 71] Protocol error[0m
+[31mCMake Error at /home/account/.espressif/v6.1/esp-idf/components/esptool_py/run_serial_tool.cmake:142 (message):
+  
+  /home/account/.espressif/tools/python/v6.1/venv/bin/python;-m;esptool;--chip;esp32s3
+  failed.
+
+
+[0m

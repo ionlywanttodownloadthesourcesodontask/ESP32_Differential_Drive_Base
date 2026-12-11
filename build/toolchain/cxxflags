@@ -1,0 +1,6 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=/home/account/CLionProjects/TMC_Motion_Controller/build/specs/picolibc.specs"
+-fno-rtti

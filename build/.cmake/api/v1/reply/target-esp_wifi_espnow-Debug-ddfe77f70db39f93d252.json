@@ -1,0 +1,132 @@
+{
+	"abstract" : true,
+	"artifacts" : 
+	[
+		{
+			"path" : "/home/account/.espressif/v6.1/esp-idf/components/esp_wifi/lib/esp32s3/libespnow.a"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"add_prebuilt_library",
+			"set_property"
+		],
+		"files" : 
+		[
+			"/home/account/.espressif/v6.1/esp-idf/tools/cmake/utilities.cmake",
+			"/home/account/.espressif/v6.1/esp-idf/components/esp_wifi/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 116,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 428,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 434,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 120,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 10
+	},
+	"id" : "esp_wifi_espnow::@c33f1523799863800685",
+	"imported" : true,
+	"interfaceCompileDependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_wifi::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_core::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_mesh::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_net80211::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_pp::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_smartconfig::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_wapi::@c33f1523799863800685"
+		}
+	],
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "__idf_esp_wifi::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_core::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_mesh::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_net80211::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_pp::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_smartconfig::@c33f1523799863800685"
+		},
+		{
+			"backtrace" : 4,
+			"id" : "esp_wifi_wapi::@c33f1523799863800685"
+		}
+	],
+	"name" : "esp_wifi_espnow",
+	"nameOnDisk" : "libespnow.a",
+	"paths" : 
+	{
+		"build" : "esp-idf/esp_wifi",
+		"source" : "/home/account/.espressif/v6.1/esp-idf/components/esp_wifi"
+	},
+	"sources" : [],
+	"type" : "STATIC_LIBRARY"
+}
